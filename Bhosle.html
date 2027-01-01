@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>साई समर्थ पशुखाद्य व रबर मॅट | सुगाव, नांदेड</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: #1b5e20; /* Dark Green - Agri theme */
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .logo p {
+            font-size: 0.85rem;
+            color: #c8e6c9;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffca28;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ffca28;
+            color: #1b5e20;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ffb300;
+        }
+
+        /* Products Section */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1b5e20;
+            font-size: 1.8rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            padding: 20px;
+            border-top: 4px solid #2e7d32;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #1b5e20;
+            font-size: 0.75rem;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            color: #1b5e20;
+            margin-bottom: 10px;
+            font-size: 1.25rem;
+        }
+
+        .card p {
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1ebe5d;
+        }
+
+        /* Features / Why Us */
+        .features {
+            background-color: #e8f5e9;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto 0;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Contact & Footer */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 10px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <h1>साई समर्थ पशुखाद्य व रबर मॅट</h1>
+            <p>सुगाव, नांदेड | दर्जेदार पशुखाद्य व मॅट्सचे विश्वसनीय नाव</p>
+        </div>
+        <nav>
+            <a href="#home">होम</a>
+            <a href="#products">उत्पादने</a>
+            <a href="#contact">संपर्क</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h2>तुमच्या जनावरांच्या आरोग्यासाठी सर्वोत्तम निवड</h2>
+        <p>उच्च दर्जाची खल्ली, चुन्नी, आणि १ वर्षाच्या वॉरंटीसह टिकाऊ काऊ रबर मॅट व पिकअप फोम रबर मॅट एकाच छताखाली.</p>
+        <a href="#products" class="btn">आमची उत्पादने पहा</a>
+    </section>
+
+    <!-- Products Section -->
+    <section class="container" id="products">
+        <h2 class="section-title">आमची प्रमुख उत्पादने</h2>
+        <div class="product-grid">
+            
+            <!-- Product 1 -->
+            <div class="card">
+                <span class="badge">१ वर्ष वॉरंटी</span>
+                <h3>रुद्रानि व व्यंकटेश काऊ रबर मॅट</h3>
+                <p><strong>साईज:</strong> 4x7 फूट | <strong>वजन:</strong> 32 kg<br>जनावरांच्या गुडघ्यांच्या सुरक्षेसाठी आणि आरामासाठी हेवी-ड्युटी व टिकाऊ रबर मॅट.</p>
+                <a href="https://wa.me/9373284249?text=नमस्कार, मला 4x7 32kg काऊ रबर मॅट बद्दल माहिती हवी आहे." class="whatsapp-btn" target="_blank">WhatsApp वर ऑर्डर करा</a>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+                <span class="badge">पिकअप स्पेशल</span>
+                <h3>पिकअप फोम रबर मॅट</h3>
+                <p>वाहतुकीदरम्यान किंवा गोठ्यात जनावरांना जास्तीत जास्त आराम देणारे सॉफ्ट व मजबूत फोम रबर मॅट.</p>
+                <a href="https://wa.me/9373284249?text=नमस्कार, मला पिकअप फोम रबर मॅट बद्दल माहिती हवी आहे." class="whatsapp-btn" target="_blank">WhatsApp वर ऑर्डर करा</a>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+                <span class="badge">ताजे व पौष्टिक</span>
+                <h3>दर्जेदार पशुखाद्य (खल्ली व चुन्नी)</h3>
+                <p>जनावरांचे दूध उत्पादन आणि आरोग्य वाढवण्यासाठी १००% शुद्ध आणि भेसळमुक्त खल्ली व चुन्नी योग्य दरात उपलब्ध.</p>
+                <a href="https://wa.me/9373284249?text=नमस्कार, मला खल्ली आणि चुन्नीच्या दरांबद्दल माहिती हवी आहे." class="whatsapp-btn" target="_blank">WhatsApp वर ऑर्डर करा</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="features">
+        <h2 class="section-title" style="margin-bottom: 10px;">आम्हालाच का निवडावे?</h2>
+        <div class="features-grid">
+            <div class="feature-box">
+                <h4>✅ १ वर्षाची वॉरंटी</h4>
+                <p>सर्व काऊ रबर मॅट्सवर खात्रीशीर वॉरंटी.</p>
+            </div>
+            <div class="feature-box">
+                <h4>🚚 योग्य दर</h4>
+                <p>शेतकरी बांधवांसाठी किफायतशीर व रास्त किंमत.</p>
+            </div>
+            <div class="feature-box">
+                <h4>⭐ विश्वसनीय गुणवत्ता</h4>
+                <p>रुद्रानि आणि व्यंकटेश यांसारखे नामांकित ब्रँड्स.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <h3>संपर्क साधा</h3>
+        <p>📍 पत्ता: साई समर्थ पशुखाद्य व रबर मॅट, सुगाव, जि. नांदेड</p>
+        <p>📞 संपर्क: +91 9373284249 (SHIVAM BHOSLE)</p>
+        <p style="margin-top: 15px; font-size: 0.85rem; color: #c8e6c9;">© 2027 साई समर्थ पशुखाद्य व रबर मॅट. सर्व हक्क राखीव.</p>
+    </footer>
+
+</body>
+</html>
